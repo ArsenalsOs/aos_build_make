@@ -585,7 +585,7 @@ function lunch()
     local product release variant
 
     # Handle the legacy format
-    local legacy=$(echo $1 | grep "-")
+    local legacy=$(echo $1 | grep -e "-")
     if [[ $# -eq 1 && -n $legacy ]]; then
         IFS="-" read -r product release variant <<< "$1"
         if [[ -z "$product" ]] || [[ -z "$release" ]] || [[ -z "$variant" ]]; then
