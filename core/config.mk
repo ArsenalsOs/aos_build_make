@@ -3,11 +3,6 @@
 # current configuration and platform, which
 # are not specific to what is being built.
 
-# ArsenalsOS: use local releasekey (vendor/lineage-priv/ symlinks to 21.0 keys,
-# keeping signature compatibility with previously releasekey-signed apps).
-# Path under vendor/lineage-priv/ makes config.mk:1366 set BUILD_KEYS := release-keys.
-PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/lineage-priv/releasekey
-
 ifndef KATI
 $(warning Directly using config.mk from make is no longer supported.)
 $(warning )
